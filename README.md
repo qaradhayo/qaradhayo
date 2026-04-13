@@ -44,8 +44,8 @@ Here are some of the projects I have worked on:
 
 ## 📫 Contact Me
 
-- 📧 Email: your-email@example.com  
-- 🌐 GitHub: https://github.com/your-username  
+- 📧 Email: qaradhayo@gmail.com  
+- 🌐 GitHub: https://github.com/qaradhayo/ 
 
 ---
 
